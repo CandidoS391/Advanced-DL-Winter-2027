@@ -1,7 +1,5 @@
 # Winter 2026 ACM DAS Advanced Deep Learning Project
 
-*Note: The final project topic hasn't been finalized. For now it is between Seeing the World Using Computer Vision (deep learning with emphasis on computer vision and convolutional neural networks) and or Predicting the Future using Deep Learning (deep learning with emphasis on sequential data, recurrent neural networks, and LSTMs). While this repository will serve as a spot for all content/resources for the project, it is currently independent of any project specifics. For reference of either or project, see the project outlines."*
-
 ## Project Leads
 - Candido Manuel Seneriches IV (Main Project Leader)
   - Contact (Discord): CaptainSen
@@ -12,9 +10,9 @@
 
 ## Overview
 
-This is the repository for the Winter 2027 ACM DAS advanced project: (Seeing the World Using Computer Vision/Predicting the Future using Deep Learning. This 8-10 week project introduces participants to the mathematical foundations and practical implementation of deep learning, with an emphasis on neural networks and computer vision. Through guided explanations and interactive demonstrations, participants will explore general deep learning concepts such as neural network architectures, forward propagation, backpropagation, training, regularization, and model evaluation; while also focusing on specific applications of deep learning such as image classification using computer vision and convolutional neural networks, or forecasting future observations from historical time-series data using recurrent neural networks (RNNs) and long short-term memory networks (LSTMs).
+This is the repository for the Winter 2027 ACM DAS advanced project: (Seeing the World Using Computer Vision/Predicting the Future using Deep Learning. This 8-10 week project introduces participants to the mathematical foundations and practical implementation of deep learning, with an emphasis on neural networks and computer vision. Through guided explanations and interactive demonstrations, participants will explore general deep learning concepts such as neural network architectures, forward propagation, backpropagation, training, regularization, and model evaluation; while also focusing on its applications to computer vision and image classification through convolutional neural networks (CNNs).
 
-After developing these foundations, participants will pursue independent projects in which they select their own datasets, implement neural network models, and investigate questions of their choosing. Participants are encouraged to experiment with different architectures, training strategies, and evaluation methods while developing an understanding of how deep learning models behave in practice.
+After developing these foundations, participants will pursue independent projects in which using the [CIFAR-10 dataset](https://www.kaggle.com/datasets/pankrzysiu/cifar10-python), they will implement neural network models, and investigate questions proposed by them. Participants are encouraged to experiment with different architectures, training strategies, and evaluation methods while developing an understanding of how deep learning models behave in practice.
 
 The project emphasizes curiosity, experimentation, and technical understanding rather than simply achieving high accuracy. It also introduces participants to good scientific practices, including documenting methodologies, interpreting results, and discussing limitations. Although formal research experience is not required and publication is not an expectation, the project can serve as a stepping stone toward more advanced machine learning work and future research opportunities. 
 
@@ -38,22 +36,22 @@ Finally any preexisting knowledge or work with deep learning is certainly welcom
 
 ## Tentative Project Schedule
 
-| Meeting | Seeing the World Using Computer Vision | Predicting the Future Using Deep Learning |
-|---|---|---|
-| 1 | Project introduction, development environment setup, and introduction to deep learning | Project introduction, development environment setup, and introduction to deep learning |
-| 2 | Neural network foundations, forward propagation, backpropagation, and introduction to CNNs | Neural network foundations, forward propagation, backpropagation, and introduction to sequential data |
-| 3 | Dataset exploration, image preprocessing, and CNN implementation | Time-series exploration, data preprocessing, and baseline forecasting models |
-| 4 | Model training, evaluation, data augmentation, and regularization | Introduction to RNNs and LSTMs, model implementation, training, and evaluation |
-| 5 | Independent project development and architectural experimentation | Independent project development and forecasting experiments |
-| 6 | Model fine-tuning, performance analysis, and project documentation | Model fine-tuning, forecasting horizon analysis, and project documentation |
-| 7 | Project showcase, discussion of experimental findings, and advanced deep learning topics | Project showcase, discussion of experimental findings, and advanced deep learning topics |
+| Meeting | Topics and Activities |
+|---|---|
+| 1 | Project introduction, development environment setup, and introduction to deep learning |
+| 2 | Neural network foundations, forward propagation, backpropagation, and introduction to CNNs |
+| 3 | Dataset exploration, image preprocessing, and CNN implementation |
+| 4 | Model training, evaluation, data augmentation, and regularization |
+| 5 | Independent project development and architectural experimentation |
+| 6 | Model fine-tuning, performance analysis, and project documentation |
+| 7 | Project showcase, discussion of experimental findings, and exploration of advanced deep learning topics |
 
-**Note:** The schedule is tentative and subject to change. Meeting dates and times will be determined once the project has been finalized.
+**Note:** The project schedule is tentative and subject to change. Specific meeting dates and times will be announced once scheduling arrangements have been finalized.
 
 ## Independent Projects and Participation Philosophy
 
 ### Project Structure and Creative Freedom
-For the Winter 2027 project, participants will have the freedom to design their own model that is trained on a predetermined dataset (TBD by the project lead) while answering an experimental question of their choosing. Although participants will work with a common dataset, they are encouraged to explore different neural network architectures, training strategies, hyperparameters, and data augmentation techniques. Above all, participants are encouraged to explore beyond the examples given during meetings and beyond what is presented in this repository. To facilitate this exploration, optional challenges will be made available throughout the project to explore specific topics in neural network theory and help participants develop ideas for their independent experiments.
+For the Winter 2027 project, participants will have the freedom to design their own model that is trained on the CIFAR-10 dataset while answering an experimental question of their choosing. Although participants will work with a common dataset, they are encouraged to explore different neural network architectures, training strategies, hyperparameters, and data augmentation techniques. Above all, participants are encouraged to explore beyond the examples given during meetings and beyond what is presented in this repository. To facilitate this exploration, optional challenges will be made available throughout the project to explore specific topics in neural network theory and help participants develop ideas for their independent experiments.
 
 ### Experimentation and Independent Learning
 When developing the model, participants are encouraged to approach their projects with curiosity, creativity, and a willingness to experiment. Instead of focusing solely on achieving high model accuracy, participants should seek to understand how and why their models behave the way they do.
