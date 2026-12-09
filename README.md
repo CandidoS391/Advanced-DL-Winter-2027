@@ -1,4 +1,4 @@
-# Winter 2026 ACM DAS Advanced Deep Learning Project
+# Winter 2027 ACM DAS Advanced Deep Learning Project
 
 ## Project Leads
 - Candido Manuel Seneriches IV (Main Project Leader)
@@ -10,7 +10,7 @@
 
 ## Overview
 
-This is the repository for the Winter 2027 ACM DAS advanced project: (Seeing the World Using Computer Vision/Predicting the Future using Deep Learning. This 8-10 week project introduces participants to the mathematical foundations and practical implementation of deep learning, with an emphasis on neural networks and computer vision. Through guided explanations and interactive demonstrations, participants will explore general deep learning concepts such as neural network architectures, forward propagation, backpropagation, training, regularization, and model evaluation; while also focusing on its applications to computer vision and image classification through convolutional neural networks (CNNs).
+This is the repository for the Winter 2027 ACM DAS advanced project: **Seeing the World Using Computer Vision**. This 8-10 week project introduces participants to the mathematical foundations and practical implementation of deep learning, with an emphasis on neural networks and computer vision. Through guided explanations and interactive demonstrations, participants will explore general deep learning concepts such as neural network architectures, forward propagation, backpropagation, training, regularization, and model evaluation; while also focusing on its applications to computer vision and image classification through convolutional neural networks (CNNs).
 
 After developing these foundations, participants will pursue independent projects in which using the [CIFAR-10 dataset](https://www.kaggle.com/datasets/pankrzysiu/cifar10-python), they will implement neural network models, and investigate questions proposed by them. Participants are encouraged to experiment with different architectures, training strategies, and evaluation methods while developing an understanding of how deep learning models behave in practice.
 
