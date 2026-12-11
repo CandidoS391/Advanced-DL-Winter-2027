@@ -29,10 +29,55 @@ Finally, whilst some of the alternative environments listed above may contain pa
 ## 3. Your First Notebook
 
 ### Creating a Notebook
+
+1. Sign in to Kaggle and open the [Code page](https://www.kaggle.com/code).
+2. Create a new Python notebook and give it a descriptive name.
+3. Run a code cell containing `print("Hello, deep learning!")`.
+4. Add a Markdown cell to record your notes and observations.
+
+Save a version after making changes, and confirm that you can reopen your saved work. See the [Kaggle notebook documentation](https://www.kaggle.com/docs/notebooks) for more information. The introductory checks below work on a CPU; a GPU is not required.
+
 ### Verifying your Environment
+
+Run this cell to check Python, PyTorch, and the selected device:
+
+```python
+import sys
+import torch
+
+print("Python:", sys.version)
+print("PyTorch:", torch.__version__)
+print("CUDA available:", torch.cuda.is_available())
+
+device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+x = torch.tensor([1.0, 2.0, 3.0], device=device)
+print("Tensor:", x)
+print("Shape:", x.shape)
+print("Device:", x.device)
+```
+
+A `False` result for CUDA availability is fine when using a CPU. Choosing a device here does not automatically move future tensors or models onto it.
+
 ### Running your First Experiment
 
-## Navigating the Repository
+Try comparing some predictions with target values:
+
+```python
+inputs = torch.tensor([1.0, 2.0, 3.0], device=device)
+targets = 2.0 * inputs
+
+weight = 1.0
+predictions = weight * inputs
+loss = torch.mean((predictions - targets) ** 2)
+
+print("Predictions:", predictions)
+print("Targets:", targets)
+print("Mean squared error:", loss.item())
+```
+
+Change `weight` to `2.0`, rerun the cell, and record how the predictions and error change. This is a manual experiment; automatic training will be introduced during the project.
+
+## 4. Navigating the Repository
 
 This GitHub repository will serve as the central location for instructional materials, supplementary resources, interactive notebooks, and independent project guidance. You are encouraged to familiarize yourself with the repository's organization and refer to it throughout the project.
 
@@ -56,10 +101,26 @@ Supplementary resources, challenges, and report-writing materials are intended t
 
 ### Opening Workshop Notebooks
 
+1. Find the relevant `.ipynb` file in the [notebooks directory](notebooks/) and preview its instructions on GitHub.
+2. Download the raw notebook file and use Kaggle's notebook import option to open your own copy. If a Kaggle link is provided instead, open it and create an editable copy.
+3. Check the notebook's instructions for required data sources and accelerator settings.
+4. Run the cells from top to bottom, then save your own version.
 
-## 6. Troubleshooting and Getting Help
+Your copy is separate from the GitHub original and will not automatically receive later changes. Check the repository for updates before each meeting.
 
-## 7. Next Steps
+## 5. Troubleshooting and Getting Help
+
+| Issue | First step to try |
+|---|---|
+| A variable is undefined | Run the earlier cells that create it. After restarting, rerun the notebook from the beginning. |
+| PyTorch cannot be imported | Check that the intended Python environment is active and that PyTorch is installed there. |
+| CUDA is unavailable | Check accelerator settings and account access. The introductory examples above also work on a CPU. |
+| A dataset cannot be found | Check the attached or downloaded data and the path used in your code. |
+| GPU memory runs out | Try a smaller batch size. Save your work before restarting the session, then rerun the setup cells. |
+
+If you are still stuck, ask in the ACM DAS Discord or contact a project lead. Include the failing cell, the error message, your environment, and what you have already tried. Do not include passwords, API keys, or other private account information.
+
+## 6. Next Steps
 Once you have set up your developmental environment and familiarized yourself with the repository, you are now officially ready to participate in the project! For now, you are encouraged to
 - Refer to the [main README](https://github.com/CandidoS391/Advanced-DL-Winter-2027) for project information, expectations, and scheduling updates.
 - Access the instructional materials in the slides and notebooks directories as they become available.
