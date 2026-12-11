@@ -55,20 +55,12 @@ This repository is the central location for meeting materials, supplementary ref
 ```text
 Advanced-DL-Winter-2027/
 ├── challenges/
-│   └── README.md
 ├── getting-started.md
 ├── notebooks/
-│   └── README.md
 ├── README.md
 ├── reports/
-│   ├── README.md
-│   └── report-guide.md
 ├── resources/
-│   ├── Mathematics.md
-│   ├── Notation.md
-│   └── README.md
 └── slides/
-    └── README.md
 ```
 
 | File or Directory | Contents |
