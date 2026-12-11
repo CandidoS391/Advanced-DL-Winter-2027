@@ -148,7 +148,7 @@ When evaluating the predictions, performance, and uncertainty of a model, probab
 A probability distribution describes how differing probabilities are assigned to possible outcomes of a discrete random variable $X$, described as
 
 ```math
-P(X=x_i) = p_i,
+P(X=x_i) = p_i.
 ```
 
 Here, $`p_i \geq 0`$ for every outcome, and $`\sum_i p_i = 1`$. In classification, a neural network may produce a probability distribution over possible classes.
@@ -166,7 +166,7 @@ In statistical learning, expected values appear when describing the average loss
 Variance measures the expected squared deviation from the mean. For a random variable with a finite second moment:
 
 ```math
-\operatorname{Var}(X) = \mathbb{E}\left[
+\mathrm{Var}(X) = \mathbb{E}\left[
 (X-\mathbb{E}[X])^2
 \right].
 ```
@@ -200,7 +200,7 @@ For binary classification, precision and recall are:
 \mathrm{Recall} = \frac{\mathrm{TP}}{\mathrm{TP}+\mathrm{FN}}.
 ```
 
-where $TP$, $FP$, and $FN$ denote true positives, false positives, and false negatives, respectively. These ratios are defined when their denominators are nonzero.
+where $\mathrm{TP}$, $\mathrm{FP}$, and $\mathrm{FN}$ denote true positives, false positives, and false negatives, respectively. These ratios are defined when their denominators are nonzero.
 
 These metrics help evaluate model behavior beyond accuracy alone, particularly when class distributions are imbalanced.
 
