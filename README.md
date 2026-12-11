@@ -48,6 +48,41 @@ Finally any preexisting knowledge or work with deep learning is certainly welcom
 
 **Note:** The project schedule is tentative and subject to change. Specific meeting dates and times will be announced once scheduling arrangements have been finalized.
 
+## Repository Contents
+
+This repository is the central location for meeting materials, supplementary references, and guidance for independent projects. The current structure is shown below; weekly materials will be added as the project progresses.
+
+```text
+Advanced-DL-Winter-2027/
+├── challenges/
+│   └── README.md
+├── getting-started.md
+├── notebooks/
+│   └── README.md
+├── README.md
+├── reports/
+│   ├── README.md
+│   └── report-guide.md
+├── resources/
+│   ├── Mathematics.md
+│   ├── Notation.md
+│   └── README.md
+└── slides/
+    └── README.md
+```
+
+| File or Directory | Contents |
+|---|---|
+| [README.md](README.md) | Project overview, prerequisites, tentative schedule, and participation expectations. |
+| [getting-started.md](getting-started.md) | Environment setup, notebook instructions, an introductory experiment, and troubleshooting guidance. |
+| [challenges/](challenges/) | Optional exercises and experimental challenges to support independent exploration. |
+| [notebooks/](notebooks/) | Interactive notebooks for meeting demonstrations and practical implementations. |
+| [reports/](reports/) | Report-writing guidance and links to example project repositories. |
+| [resources/](resources/) | Supplementary references, including mathematical foundations and notation. |
+| [slides/](slides/) | Presentation slides for project meetings. |
+
+Some directories currently contain introductory README files; their instructional materials will be added throughout the project.
+
 ## Independent Projects and Participation Philosophy
 
 ### Project Structure and Creative Freedom
