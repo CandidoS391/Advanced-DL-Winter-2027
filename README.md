@@ -10,7 +10,7 @@
 
 ## Overview
 
-This is the repository for the Winter 2027 ACM DAS advanced project: **Seeing the World Using Computer Vision**. This 8-10 week project introduces participants to the mathematical foundations and practical implementation of deep learning, with an emphasis on neural networks and computer vision. Through guided explanations and interactive demonstrations, participants will explore general deep learning concepts such as neural network architectures, forward propagation, backpropagation, training, regularization, and model evaluation; while also focusing on its applications to computer vision and image classification through convolutional neural networks (CNNs).
+This is the repository for the Winter 2027 ACM DAS advanced project: **Seeing the World Using Computer Vision**. Across eight planned meetings, the project introduces participants to the mathematical foundations and practical implementation of deep learning, with an emphasis on neural networks and computer vision. Through guided explanations and interactive demonstrations, participants will explore general deep learning concepts such as neural network architectures, forward propagation, backpropagation, training, regularization, and model evaluation; while also focusing on its applications to computer vision and image classification through convolutional neural networks (CNNs).
 
 After developing these foundations, participants will pursue independent projects in which using the [CIFAR-10 dataset](https://www.kaggle.com/datasets/pankrzysiu/cifar10-python), they will implement neural network models, and investigate questions proposed by them. Participants are encouraged to experiment with different architectures, training strategies, and evaluation methods while developing an understanding of how deep learning models behave in practice.
 
@@ -36,17 +36,20 @@ Finally any preexisting knowledge or work with deep learning is certainly welcom
 
 ## Tentative Project Schedule
 
+**Tentative schedule.** The project is planned to start in Week 2 of Winter 2027, with eight live meetings and an optional online wrap-up through Friday, March 19. Each date below marks the Sunday that starts that week. Meeting days, times, and topics are subject to change. We’ll announce confirmed details and any updates on the ACM DAS Discord.
+
 | Meeting | Topics and Activities |
 |---|---|
-| 1 | Project introduction, development environment setup, and introduction to deep learning |
-| 2 | Neural network foundations, forward propagation, backpropagation, and introduction to CNNs |
-| 3 | Dataset exploration, image preprocessing, and CNN implementation |
-| 4 | Model training, evaluation, data augmentation, and regularization |
-| 5 | Independent project development and architectural experimentation |
-| 6 | Model fine-tuning, performance analysis, and project documentation |
-| 7 | Project showcase, discussion of experimental findings, and exploration of advanced deep learning topics |
-
-**Note:** The project schedule is tentative and subject to change. Specific meeting dates and times will be announced once scheduling arrangements have been finalized.
+| 1 · Jan. 10 | Project introduction, development environment setup, and introduction to deep learning |
+| 2 · Jan. 17 | Neural network foundations, forward propagation, backpropagation, and introduction to CNNs |
+| 3 · Jan. 24 | CIFAR-10 dataset exploration, image preprocessing, and CNN implementation |
+| 4 · Jan. 31 | Model training, evaluation, data augmentation, and regularization |
+| 5 · Feb. 7 | Design an independent experiment: choose a research question, set a baseline, and decide what to measure |
+| — · Feb. 14 | Independent work and catch-up week with no scheduled meeting |
+| 6 · Feb. 21 | Independent project development and architectural experimentation |
+| 7 · Feb. 28 | Model fine-tuning, performance analysis, and project documentation |
+| 8 · Mar. 7 | Project showcase, discussion of experimental findings, and exploration of advanced deep learning topics |
+| — · Mar. 14 | Optional asynchronous wrap-up and sharing through Friday, March 19 |
 
 ## Repository Contents
 
