@@ -42,14 +42,26 @@ Finally any preexisting knowledge or work with deep learning is certainly welcom
 |---|---|
 | 1 · Jan. 10 | Project introduction, development environment setup, and introduction to deep learning |
 | 2 · Jan. 17 | Neural network foundations, forward propagation, backpropagation, and introduction to CNNs |
-| 3 · Jan. 24 | CIFAR-10 dataset exploration, image preprocessing, and CNN implementation |
-| 4 · Jan. 31 | Model training, evaluation, data augmentation, and regularization |
-| 5 · Feb. 7 | Design an independent experiment: choose a research question, set a baseline, and decide what to measure |
+| 3 · Jan. 24 | CIFAR-10 dataset exploration, image preprocessing, and baseline CNN implementation |
+| 4 · Jan. 31 | Model training, optimization, evaluation, regularization, and establishing baseline performance |
+| 5 · Feb. 7 | Introduction to experimentation tracks and **Building a Better CNN** — exploring network architectures, model complexity, and architectural improvements |
 | — · Feb. 14 | Independent work and catch-up week with no scheduled meeting |
-| 6 · Feb. 21 | Independent project development and architectural experimentation |
-| 7 · Feb. 28 | Model fine-tuning, performance analysis, and project documentation |
-| 8 · Mar. 7 | Project showcase, discussion of experimental findings, and exploration of advanced deep learning topics |
+| 6 · Feb. 21 | **Learning Under Transformation** — exploring data augmentation, generalization, and robustness to image transformations |
+| 7 · Feb. 28 | **Through the Eyes of a Neural Network** — introduction to explainable AI, Grad-CAM, and visual interpretation of model predictions |
+| 8 · Mar. 7 | Optional project showcase, peer feedback, discussion of experimental findings, and exploration of contemporary deep learning research |
 | — · Mar. 14 | Optional asynchronous wrap-up and sharing through Friday, March 19 |
+
+Beginning with Meeting 5, participants will be introduced to
+three experimentation tracks that provide potential directions
+for their individual projects. Each subsequent technical workshop
+will explore one of these tracks while providing time for
+independent experimentation and project development.
+
+Participants are encouraged to explore whichever direction
+interests them, combine concepts across multiple tracks, or
+pursue an alternative experimental question relevant to the
+project. Supporting materials for all three tracks will be
+made available beginning with Meeting 5.
 
 ## Repository Contents
 
